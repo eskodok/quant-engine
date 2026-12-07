@@ -1,15 +1,15 @@
-# Scan harian — 2026-12-04 11:32 UTC (18:32 WIB)
+# Scan harian — 2026-12-07 04:16 UTC (11:16 WIB)
 
 | Simbol | TF | Aksi | Regime | Conf | Close | SL | TP | Validasi | Catatan |
 |---|---|---|---|---|---|---|---|---|---|
-| BTC/USDT | 4h | **NO_TRADE** | DOWNTREND | 60% | 50,624.4 |  |  | FIX |  |
-| ETH/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,547.08 |  |  | SCRAP |  |
-| SOL/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 17% | 67 |  |  | SCRAP |  |
-| BNB/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 502.832 |  |  | FIX |  |
-| BTC/USDT | 1d | **NO_TRADE** | DOWNTREND | 50% | 52,854.8 |  |  | FIX | outlier.return |
-| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,614.14 |  |  | SCRAP | outlier.return |
-| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 7% | 68.73 |  |  | SCRAP | outlier.return |
-| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 518.777 |  |  | FIX | outlier.return |
+| BTC/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 47,201 |  |  | FIX |  |
+| ETH/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,468.54 |  |  | SCRAP |  |
+| SOL/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 17% | 61.44 |  |  | SCRAP |  |
+| BNB/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 460.39 |  |  | FIX |  |
+| BTC/USDT | 1d | **NO_TRADE** | DOWNTREND | 50% | 46,438.5 |  |  | FIX | outlier.return |
+| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,432.2 |  |  | SCRAP | outlier.return |
+| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 7% | 61.22 |  |  | SCRAP | outlier.return |
+| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 50% | 458.63 |  |  | FIX | outlier.return |
 | BBCA | 1d | **NO_TRADE** | DOWNTREND | 5% | 6,100 |  |  | SCRAP |  |
 | BBRI | 1d | **NO_TRADE** | DOWNTREND | 8% | 3,100 |  |  | SCRAP |  |
 | BMRI | 1d | **NO_TRADE** | DOWNTREND | 0% | 4,000 |  |  | SCRAP |  |
@@ -32,7 +32,7 @@
 | BUMI | 1d | **NO_TRADE** | DOWNTREND | 0% | 146 |  |  | SCRAP | volume.spikes |
 | ANTM | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 2,770 |  |  | SCRAP |  |
 | CDIA | 1d | DATA_BLOCKED | | | | | | | history: hanya 344 bar (< 400) |
-| DSSA | 1d | DATA_BLOCKED | | | | | | | stale_bars: 747 bar (38.3%) volume 0 & datar |
+| DSSA | 1d | DATA_BLOCKED | | | | | | | stale_bars: 745 bar (38.3%) volume 0 & datar |
 | TPIA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 10% | 1,400 |  |  | SCRAP |  |
 | SCMA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 20% | 147 |  |  | SCRAP |  |
 | KLBF | 1d | **NO_TRADE** | DOWNTREND | 16% | 775 |  |  | SCRAP |  |
@@ -44,7 +44,7 @@
 | KPIG | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 30 |  |  | NONE | volume.spikes |
 | LUCY | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 80 |  |  | NONE | stale_bars; volume.spikes |
 | BULL | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 252 |  |  | NONE | stale_bars |
-| BNBR | 1d | DATA_BLOCKED | | | | | | | stale_bars: 1054 bar (54.1%) volume 0 & datar; outlier.return: 2 bar |return| > 36% (terakhir 2026-05-18); outlier.gap_open: 2 open gap > 36% |
+| BNBR | 1d | DATA_BLOCKED | | | | | | | stale_bars: 1051 bar (54.0%) volume 0 & datar; outlier.return: 2 bar |return| > 36% (terakhir 2026-05-18); outlier.gap_open: 2 open gap > 36% |
 | COCO | 1d | DATA_BLOCKED | | | | | | | outlier.return: 2 bar |return| > 36% (terakhir 2026-06-29); outlier.gap_open: 2 open gap > 36% |
 | DEWA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 264 |  |  | NONE | stale_bars; volume.spikes |
 | MUTU | 1d | **NO_TRADE** | SIDEWAYS | 0% | 112 |  |  | NONE | volume.spikes |
@@ -54,7 +54,7 @@
 
 ## Regime pasar
 
-- BTC/USDT (4h): DOWNTREND — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
+- BTC/USDT (4h): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - ETH/USDT (4h): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - SOL/USDT (4h): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - BNB/USDT (4h): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
