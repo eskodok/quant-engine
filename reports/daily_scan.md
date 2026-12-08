@@ -1,54 +1,54 @@
-# Scan harian — 2026-12-07 04:16 UTC (11:16 WIB)
+# Scan harian — 2026-12-08 08:12 UTC (15:12 WIB)
 
 | Simbol | TF | Aksi | Regime | Conf | Close | SL | TP | Validasi | Catatan |
 |---|---|---|---|---|---|---|---|---|---|
-| BTC/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 47,201 |  |  | FIX |  |
-| ETH/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,468.54 |  |  | SCRAP |  |
-| SOL/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 17% | 61.44 |  |  | SCRAP |  |
-| BNB/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 460.39 |  |  | FIX |  |
-| BTC/USDT | 1d | **NO_TRADE** | DOWNTREND | 50% | 46,438.5 |  |  | FIX | outlier.return |
-| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,432.2 |  |  | SCRAP | outlier.return |
-| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 7% | 61.22 |  |  | SCRAP | outlier.return |
-| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 50% | 458.63 |  |  | FIX | outlier.return |
-| BBCA | 1d | **NO_TRADE** | DOWNTREND | 5% | 6,100 |  |  | SCRAP |  |
-| BBRI | 1d | **NO_TRADE** | DOWNTREND | 8% | 3,100 |  |  | SCRAP |  |
-| BMRI | 1d | **NO_TRADE** | DOWNTREND | 0% | 4,000 |  |  | SCRAP |  |
-| BBNI | 1d | **NO_TRADE** | DOWNTREND | 0% | 3,640 |  |  | SCRAP |  |
-| TLKM | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 2,120 |  |  | SCRAP |  |
+| BTC/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 47,619 |  |  | FIX |  |
+| ETH/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,441.96 |  |  | SCRAP |  |
+| SOL/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 17% | 59.5 |  |  | SCRAP |  |
+| BNB/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 449.339 |  |  | FIX |  |
+| BTC/USDT | 1d | **NO_TRADE** | DOWNTREND | 50% | 47,425.7 |  |  | FIX | outlier.return |
+| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,443.03 |  |  | SCRAP | outlier.return |
+| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 7% | 59.15 |  |  | SCRAP | outlier.return |
+| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 50% | 450.245 |  |  | FIX | outlier.return |
+| BBCA | 1d | **NO_TRADE** | DOWNTREND | 5% | 6,050 |  |  | SCRAP |  |
+| BBRI | 1d | **NO_TRADE** | DOWNTREND | 8% | 3,080 |  |  | SCRAP |  |
+| BMRI | 1d | **NO_TRADE** | DOWNTREND | 0% | 3,960 |  |  | SCRAP |  |
+| BBNI | 1d | **NO_TRADE** | DOWNTREND | 0% | 3,600 |  |  | SCRAP |  |
+| TLKM | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 2,080 |  |  | SCRAP |  |
 | ICBP | 1d | **NO_TRADE** | SIDEWAYS | 5% | 7,225 |  |  | SCRAP |  |
-| PGAS | 1d | **NO_TRADE** | SIDEWAYS | 5% | 1,605 |  |  | SCRAP |  |
-| AADI | 1d | **AVOID_OR_EXIT** | UPTREND | 0% | 9,950 |  |  | SCRAP |  |
-| AKRA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,280 |  |  | SCRAP |  |
-| AMMN | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 3,630 |  |  | SCRAP |  |
-| ASII | 1d | **NO_TRADE** | SIDEWAYS | 20% | 5,700 |  |  | SCRAP |  |
-| BREN | 1d | **NO_TRADE** | DOWNTREND | 0% | 2,880 |  |  | SCRAP |  |
-| EMAS | 1d | DATA_BLOCKED | | | | | | | history: hanya 292 bar (< 400) |
-| ENRG | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 690 |  |  | SCRAP | volume.spikes |
-| ESSA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 525 |  |  | SCRAP |  |
-| JPFA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,440 |  |  | SCRAP |  |
-| PTRO | 1d | **AVOID_OR_EXIT** | DOWNTREND | 45% | 2,460 |  |  | FIX |  |
-| MAPI | 1d | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,045 |  |  | SCRAP |  |
-| INDF | 1d | **NO_TRADE** | UPTREND | 5% | 7,425 |  |  | SCRAP |  |
-| BUMI | 1d | **NO_TRADE** | DOWNTREND | 0% | 146 |  |  | SCRAP | volume.spikes |
-| ANTM | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 2,770 |  |  | SCRAP |  |
-| CDIA | 1d | DATA_BLOCKED | | | | | | | history: hanya 344 bar (< 400) |
-| DSSA | 1d | DATA_BLOCKED | | | | | | | stale_bars: 745 bar (38.3%) volume 0 & datar |
-| TPIA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 10% | 1,400 |  |  | SCRAP |  |
-| SCMA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 20% | 147 |  |  | SCRAP |  |
+| PGAS | 1d | **NO_TRADE** | SIDEWAYS | 5% | 1,585 |  |  | SCRAP |  |
+| AADI | 1d | **AVOID_OR_EXIT** | SIDEWAYS | 0% | 9,350 |  |  | SCRAP |  |
+| AKRA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,240 |  |  | SCRAP |  |
+| AMMN | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 3,740 |  |  | SCRAP |  |
+| ASII | 1d | **NO_TRADE** | SIDEWAYS | 20% | 5,650 |  |  | SCRAP |  |
+| BREN | 1d | **NO_TRADE** | DOWNTREND | 0% | 2,870 |  |  | SCRAP |  |
+| EMAS | 1d | DATA_BLOCKED | | | | | | | history: hanya 293 bar (< 400) |
+| ENRG | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 680 |  |  | SCRAP | volume.spikes |
+| ESSA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 515 |  |  | SCRAP |  |
+| JPFA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,405 |  |  | SCRAP |  |
+| PTRO | 1d | **AVOID_OR_EXIT** | DOWNTREND | 45% | 2,310 |  |  | FIX |  |
+| MAPI | 1d | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,025 |  |  | SCRAP |  |
+| INDF | 1d | **NO_TRADE** | UPTREND | 5% | 7,300 |  |  | SCRAP |  |
+| BUMI | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 143 |  |  | SCRAP | volume.spikes |
+| ANTM | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 2,800 |  |  | SCRAP |  |
+| CDIA | 1d | DATA_BLOCKED | | | | | | | history: hanya 345 bar (< 400) |
+| DSSA | 1d | DATA_BLOCKED | | | | | | | stale_bars: 744 bar (38.3%) volume 0 & datar |
+| TPIA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 10% | 1,320 |  |  | SCRAP |  |
+| SCMA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 20% | 144 |  |  | SCRAP |  |
 | KLBF | 1d | **NO_TRADE** | DOWNTREND | 16% | 775 |  |  | SCRAP |  |
-| UNVR | 1d | **NO_TRADE** | DOWNTREND | 5% | 1,665 |  |  | SCRAP |  |
-| MNCN | 1d | **AVOID_OR_EXIT** | DOWNTREND | 5% | 85 |  |  | SCRAP |  |
-| UNTR | 1d | **NO_TRADE** | DOWNTREND | 19% | 24,575 |  |  | SCRAP |  |
-| CUAN | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 382 |  |  | NONE | stale_bars |
+| UNVR | 1d | **NO_TRADE** | DOWNTREND | 5% | 1,640 |  |  | SCRAP |  |
+| MNCN | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 81 |  |  | SCRAP |  |
+| UNTR | 1d | **NO_TRADE** | DOWNTREND | 19% | 24,375 |  |  | SCRAP |  |
+| CUAN | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 362 |  |  | NONE | stale_bars |
 | INET | 1d | DATA_BLOCKED | | | | | | | outlier.return: 1 bar |return| > 36% (terakhir 2025-12-29); outlier.gap_open: 1 open gap > 36% |
-| KPIG | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 30 |  |  | NONE | volume.spikes |
-| LUCY | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 80 |  |  | NONE | stale_bars; volume.spikes |
-| BULL | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 252 |  |  | NONE | stale_bars |
-| BNBR | 1d | DATA_BLOCKED | | | | | | | stale_bars: 1051 bar (54.0%) volume 0 & datar; outlier.return: 2 bar |return| > 36% (terakhir 2026-05-18); outlier.gap_open: 2 open gap > 36% |
+| KPIG | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 28 |  |  | NONE | volume.spikes |
+| LUCY | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 79 |  |  | NONE | stale_bars; volume.spikes |
+| BULL | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 248 |  |  | NONE | stale_bars |
+| BNBR | 1d | DATA_BLOCKED | | | | | | | stale_bars: 1050 bar (54.0%) volume 0 & datar; outlier.return: 2 bar |return| > 36% (terakhir 2026-05-18); outlier.gap_open: 2 open gap > 36% |
 | COCO | 1d | DATA_BLOCKED | | | | | | | outlier.return: 2 bar |return| > 36% (terakhir 2026-06-29); outlier.gap_open: 2 open gap > 36% |
 | DEWA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 264 |  |  | NONE | stale_bars; volume.spikes |
-| MUTU | 1d | **NO_TRADE** | SIDEWAYS | 0% | 112 |  |  | NONE | volume.spikes |
-| KIJA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 115 |  |  | NONE | volume.spikes |
+| MUTU | 1d | **NO_TRADE** | SIDEWAYS | 0% | 111 |  |  | NONE | volume.spikes |
+| KIJA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 116 |  |  | NONE | volume.spikes |
 
 **Setup LONG hari ini: 0**
 
@@ -69,7 +69,7 @@
 - TLKM (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - ICBP (1d): SIDEWAYS — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
 - PGAS (1d): SIDEWAYS — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
-- AADI (1d): UPTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
+- AADI (1d): SIDEWAYS — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - AKRA (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - AMMN (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - ASII (1d): SIDEWAYS — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
@@ -80,7 +80,7 @@
 - PTRO (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - MAPI (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - INDF (1d): UPTREND — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
-- BUMI (1d): DOWNTREND — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
+- BUMI (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - ANTM (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - TPIA (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
 - SCMA (1d): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
