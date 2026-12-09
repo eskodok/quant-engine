@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 08:12:15.510437+00:00",
+  "generated": "2026-12-09 07:40:58.851767+00:00",
   "items": [
     {
       "key": "crypto_spot__BTC-USDT__4h",
@@ -15,15 +15,15 @@
         "market": "crypto_spot",
         "timeframe": "4h",
         "strategy": "bollinger_reversion",
-        "as_of": "2026-12-08 04:00:00+00:00",
+        "as_of": "2026-12-09 00:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 47619.0,
+        "entry_ref": 47443.9,
         "entry_zone": [
-          47192.559513,
-          48045.440487
+          47059.389323,
+          47828.410677
         ],
-        "stop": 44207.476106879745,
-        "target": 57853.57167936076,
+        "stop": 44367.814585722655,
+        "target": 56672.15624283203,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -32,10 +32,10 @@
         "confidence_notes": [
           "verdict validasi FIX -> basis 0.35",
           "PF OOS 2.32 -> +0.20",
-          "ADX 39 > 25 tren kuat -> +0.05"
+          "ADX 36 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 39, RSI 46, close vs EMA20/50/200: +0.2%/-6.6%/-22.3%",
+          "regime DOWNTREND, ADX 36, RSI 47, close vs EMA20/50/200: -0.0%/-5.7%/-21.7%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -57,15 +57,15 @@
         "market": "crypto_spot",
         "timeframe": "4h",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-08 04:00:00+00:00",
+        "as_of": "2026-12-09 00:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 1441.96,
+        "entry_ref": 1422.38,
         "entry_zone": [
-          1430.028226,
-          1453.891774
+          1411.441581,
+          1433.318419
         ],
-        "stop": 1400.2464513675282,
-        "target": 1504.5303229487079,
+        "stop": 1381.0131623962554,
+        "target": 1484.430256405617,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -74,10 +74,10 @@
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 0.64 -> +0.00",
-          "ADX 32 > 25 tren kuat -> +0.05"
+          "ADX 30 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 32, RSI 45, close vs EMA20/50/200: -0.9%/-5.1%/-18.7%",
+          "regime DOWNTREND, ADX 30, RSI 44, close vs EMA20/50/200: -1.6%/-5.4%/-19.1%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -99,15 +99,15 @@
         "market": "crypto_spot",
         "timeframe": "4h",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-08 04:00:00+00:00",
+        "as_of": "2026-12-09 00:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 59.5,
+        "entry_ref": 59.59,
         "entry_zone": [
-          58.993299,
-          60.006701
+          59.121518,
+          60.058482
         ],
-        "stop": 57.67659774284128,
-        "target": 64.97020677147616,
+        "stop": 57.66303679406789,
+        "target": 65.37088961779634,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -116,10 +116,10 @@
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 1.65 -> +0.12",
-          "ADX 38 > 25 tren kuat -> +0.05"
+          "ADX 36 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 38, RSI 42, close vs EMA20/50/200: -2.3%/-7.1%/-20.1%",
+          "regime DOWNTREND, ADX 36, RSI 44, close vs EMA20/50/200: -1.3%/-5.8%/-19.2%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -141,15 +141,15 @@
         "market": "crypto_spot",
         "timeframe": "4h",
         "strategy": "donchian_breakout",
-        "as_of": "2026-12-08 04:00:00+00:00",
+        "as_of": "2026-12-09 00:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 449.339,
+        "entry_ref": 444.656,
         "entry_zone": [
-          445.994229,
-          452.683771
+          441.649495,
+          447.662505
         ],
-        "stop": 422.58083508000567,
-        "target": 502.85532983998866,
+        "stop": 420.6039604635728,
+        "target": 492.76007907285447,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -158,10 +158,10 @@
         "confidence_notes": [
           "verdict validasi FIX -> basis 0.35",
           "PF OOS 2.95 -> +0.20",
-          "ADX 43 > 25 tren kuat -> +0.05"
+          "ADX 44 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 43, RSI 40, close vs EMA20/50/200: -2.0%/-7.9%/-21.2%",
+          "regime DOWNTREND, ADX 44, RSI 40, close vs EMA20/50/200: -1.9%/-7.4%/-21.1%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -189,15 +189,15 @@
         "market": "crypto_spot",
         "timeframe": "1d",
         "strategy": "bollinger_reversion",
-        "as_of": "2026-12-07 00:00:00+00:00",
+        "as_of": "2026-12-08 00:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 47425.7,
+        "entry_ref": 47330.5,
         "entry_zone": [
-          46462.951476,
-          48388.448524
+          46401.504942,
+          48259.495058
         ],
-        "stop": 39723.71181047059,
-        "target": 70531.66456858822,
+        "stop": 39898.53953829412,
+        "target": 69626.38138511764,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -207,10 +207,10 @@
           "verdict validasi FIX -> basis 0.35",
           "PF OOS 2.32 -> +0.20",
           "ADX 54 > 25 tren kuat -> +0.05",
-          "ATR 8.1% sangat tinggi -> -0.10"
+          "ATR 7.9% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 54, RSI 26, close vs EMA20/50/200: -16.1%/-27.1%/-34.5%",
+          "regime DOWNTREND, ADX 54, RSI 25, close vs EMA20/50/200: -15.0%/-26.4%/-34.4%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -240,15 +240,15 @@
         "market": "crypto_spot",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 00:00:00+00:00",
+        "as_of": "2026-12-08 00:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 1443.03,
+        "entry_ref": 1429.29,
         "entry_zone": [
-          1412.972044,
-          1473.087956
+          1400.287433,
+          1458.292567
         ],
-        "stop": 1183.2040874233373,
-        "target": 1832.768868864994,
+        "stop": 1185.314866893099,
+        "target": 1795.2526996603515,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -258,10 +258,10 @@
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 0.64 -> +0.00",
           "ADX 48 > 25 tren kuat -> +0.05",
-          "ATR 8.3% sangat tinggi -> -0.10"
+          "ATR 8.1% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 48, RSI 29, close vs EMA20/50/200: -11.8%/-23.7%/-33.2%",
+          "regime DOWNTREND, ADX 48, RSI 28, close vs EMA20/50/200: -11.6%/-23.7%/-33.6%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -291,15 +291,15 @@
         "market": "crypto_spot",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 00:00:00+00:00",
+        "as_of": "2026-12-08 00:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 59.15,
+        "entry_ref": 59.73,
         "entry_zone": [
-          57.811509,
-          60.488491
+          58.44158,
+          61.01842
         ],
-        "stop": 49.373017838915615,
-        "target": 88.48094648325315,
+        "stop": 49.47315942185021,
+        "target": 90.50052173444935,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -309,10 +309,10 @@
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 1.65 -> +0.12",
           "ADX 42 > 25 tren kuat -> +0.05",
-          "ATR 9.1% sangat tinggi -> -0.10"
+          "ATR 8.6% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 42, RSI 29, close vs EMA20/50/200: -14.1%/-25.6%/-35.0%",
+          "regime DOWNTREND, ADX 42, RSI 31, close vs EMA20/50/200: -12.1%/-24.1%/-34.2%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -342,15 +342,15 @@
         "market": "crypto_spot",
         "timeframe": "1d",
         "strategy": "donchian_breakout",
-        "as_of": "2026-12-07 00:00:00+00:00",
+        "as_of": "2026-12-08 00:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 450.245,
+        "entry_ref": 446.682,
         "entry_zone": [
-          441.624764,
-          458.865236
+          438.368513,
+          454.995487
         ],
         "stop": 399.18,
-        "target": 552.375,
+        "target": 541.686,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -360,10 +360,10 @@
           "verdict validasi FIX -> basis 0.35",
           "PF OOS 2.95 -> +0.20",
           "ADX 51 > 25 tren kuat -> +0.05",
-          "ATR 7.7% sangat tinggi -> -0.10"
+          "ATR 7.4% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 51, RSI 26, close vs EMA20/50/200: -15.2%/-25.0%/-31.7%",
+          "regime DOWNTREND, ADX 51, RSI 26, close vs EMA20/50/200: -14.6%/-24.9%/-32.0%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -387,15 +387,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
         "entry_ref": 6050.0,
         "entry_zone": [
-          6001.624247,
-          6098.375753
+          6003.740372,
+          6096.259628
         ],
-        "stop": 5828.248493551726,
-        "target": 6382.627259672411,
+        "stop": 5832.480744012317,
+        "target": 6376.278883981525,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -407,7 +407,7 @@
           "ADX 33 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 33, RSI 60, close vs EMA20/50/200: +4.3%/+5.3%/-4.3%",
+          "regime DOWNTREND, ADX 33, RSI 60, close vs EMA20/50/200: +3.8%/+5.1%/-4.2%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -429,15 +429,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
-        "action": "NO_TRADE",
-        "entry_ref": 3080.0,
+        "as_of": "2026-12-08 09:00:00+00:00",
+        "action": "AVOID_OR_EXIT",
+        "entry_ref": 3020.0,
         "entry_zone": [
-          3059.150098,
-          3100.849902
+          2999.389377,
+          3040.610623
         ],
-        "stop": 2988.3001960315933,
-        "target": 3263.3996079368135,
+        "stop": 2968.778753457908,
+        "target": 3122.442493084184,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -448,8 +448,8 @@
           "PF OOS 1.49 -> +0.08"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 17, RSI 55, close vs EMA20/50/200: +1.1%/+1.8%/-3.5%",
-          "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
+          "regime DOWNTREND, ADX 16, RSI 49, close vs EMA20/50/200: -0.8%/-0.1%/-5.3%",
+          "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
         "validation_verdict": "SCRAP",
@@ -470,15 +470,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
         "entry_ref": 3960.0,
         "entry_zone": [
-          3937.143763,
-          3982.856237
+          3937.883494,
+          3982.116506
         ],
-        "stop": 3904.2875252880563,
-        "target": 4043.568712067916,
+        "stop": 3875.7669877674807,
+        "target": 4086.349518348779,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -489,7 +489,7 @@
           "PF OOS 0.24 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 14, RSI 52, close vs EMA20/50/200: +0.1%/+0.3%/-6.5%",
+          "regime DOWNTREND, ADX 14, RSI 52, close vs EMA20/50/200: +0.1%/+0.2%/-6.5%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -511,15 +511,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 3600.0,
+        "entry_ref": 3580.0,
         "entry_zone": [
-          3577.607943,
-          3622.392057
+          3558.314519,
+          3601.685481
         ],
-        "stop": 3535.2158865924043,
-        "target": 3729.5682268151913,
+        "stop": 3506.62903755009,
+        "target": 3726.7419248998203,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -530,7 +530,7 @@
           "PF OOS 1.04 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 20, RSI 55, close vs EMA20/50/200: +1.0%/+2.4%/-2.5%",
+          "regime DOWNTREND, ADX 19, RSI 53, close vs EMA20/50/200: +0.4%/+1.8%/-3.0%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -552,15 +552,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 2080.0,
+        "entry_ref": 2110.0,
         "entry_zone": [
-          2060.53643,
-          2099.46357
+          2091.033828,
+          2128.966172
         ],
-        "stop": 2011.0728603990583,
-        "target": 2183.3907094014126,
+        "stop": 2012.0676560848397,
+        "target": 2256.8985158727405,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -571,7 +571,7 @@
           "PF OOS 0.49 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 13, RSI 49, close vs EMA20/50/200: -0.3%/-3.7%/-18.8%",
+          "regime DOWNTREND, ADX 12, RSI 51, close vs EMA20/50/200: +1.1%/-2.3%/-17.5%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -593,15 +593,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 7225.0,
+        "entry_ref": 7275.0,
         "entry_zone": [
-          7179.085543,
-          7270.914457
+          7230.133004,
+          7319.866996
         ],
-        "stop": 6958.171086018933,
-        "target": 7625.243370971601,
+        "stop": 7060.266008446152,
+        "target": 7597.100987330772,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -613,7 +613,7 @@
           "ADX 33 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime SIDEWAYS, ADX 33, RSI 68, close vs EMA20/50/200: +3.8%/+6.6%/+0.4%",
+          "regime SIDEWAYS, ADX 33, RSI 69, close vs EMA20/50/200: +4.1%/+7.0%/+1.1%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "SIDEWAYS",
@@ -635,15 +635,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 1585.0,
+        "entry_ref": 1625.0,
         "entry_zone": [
-          1573.354212,
-          1596.645788
+          1613.382483,
+          1636.617517
         ],
-        "stop": 1496.7084249876439,
-        "target": 1761.5831500247123,
+        "stop": 1551.7649660599552,
+        "target": 1771.4700678800896,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -652,10 +652,10 @@
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 0.48 -> +0.00",
-          "ADX 29 > 25 tren kuat -> +0.05"
+          "ADX 30 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime SIDEWAYS, ADX 29, RSI 61, close vs EMA20/50/200: +3.2%/+6.6%/+0.3%",
+          "regime SIDEWAYS, ADX 30, RSI 66, close vs EMA20/50/200: +5.3%/+8.9%/+2.8%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "SIDEWAYS",
@@ -677,15 +677,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 9350.0,
+        "entry_ref": 9425.0,
         "entry_zone": [
-          9250.138227,
-          9449.861773
+          9328.253354,
+          9521.746646
         ],
-        "stop": 9150.276454405937,
-        "target": 9749.447091188125,
+        "stop": 9156.506707662656,
+        "target": 9961.986584674687,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -696,7 +696,7 @@
           "PF OOS 0.00 -> +0.00"
         ],
         "reasons": [
-          "regime SIDEWAYS, ADX 16, RSI 34, close vs EMA20/50/200: -9.3%/-11.2%/-5.0%",
+          "regime SIDEWAYS, ADX 17, RSI 36, close vs EMA20/50/200: -7.8%/-10.1%/-4.2%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "SIDEWAYS",
@@ -718,15 +718,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 1240.0,
+        "entry_ref": 1245.0,
         "entry_zone": [
-          1227.942624,
-          1252.057376
+          1233.178865,
+          1256.821135
         ],
-        "stop": 1210.8852485094963,
-        "target": 1283.6721272357556,
+        "stop": 1196.357730758818,
+        "target": 1317.963403861773,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -737,7 +737,7 @@
           "PF OOS 1.03 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 20, RSI 42, close vs EMA20/50/200: -3.3%/-6.4%/-8.0%",
+          "regime DOWNTREND, ADX 20, RSI 43, close vs EMA20/50/200: -2.6%/-5.8%/-7.6%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -759,15 +759,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 3740.0,
+        "entry_ref": 3690.0,
         "entry_zone": [
-          3692.209964,
-          3787.790036
+          3642.766395,
+          3737.233605
         ],
-        "stop": 3414.4199277120324,
-        "target": 4391.160144575935,
+        "stop": 3455.5327900183156,
+        "target": 4158.934419963369,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -778,7 +778,7 @@
           "PF OOS 0.00 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 18, RSI 55, close vs EMA20/50/200: +5.4%/-0.1%/-18.5%",
+          "regime DOWNTREND, ADX 18, RSI 53, close vs EMA20/50/200: +3.6%/-1.4%/-19.4%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -800,15 +800,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 5650.0,
+        "entry_ref": 5675.0,
         "entry_zone": [
-          5602.227189,
-          5697.772811
+          5628.853819,
+          5721.146181
         ],
-        "stop": 5479.454378942769,
-        "target": 5905.818431585847,
+        "stop": 5482.707637589714,
+        "target": 5963.438543615429,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -820,7 +820,7 @@
           "ADX 28 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime SIDEWAYS, ADX 28, RSI 58, close vs EMA20/50/200: +2.5%/+8.1%/+7.4%",
+          "regime SIDEWAYS, ADX 28, RSI 59, close vs EMA20/50/200: +2.7%/+8.2%/+7.7%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "SIDEWAYS",
@@ -842,15 +842,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 2870.0,
+        "entry_ref": 2740.0,
         "entry_zone": [
-          2817.896314,
-          2922.103686
+          2688.760863,
+          2791.239137
         ],
-        "stop": 2355.792628200395,
-        "target": 3898.41474359921,
+        "stop": 2507.521726186081,
+        "target": 3204.9565476278376,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -860,10 +860,10 @@
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 0.00 -> +0.00",
           "ADX 27 > 25 tren kuat -> +0.05",
-          "ATR 7.3% sangat tinggi -> -0.10"
+          "ATR 7.5% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 27, RSI 65, close vs EMA20/50/200: +15.8%/+14.9%/-27.6%",
+          "regime DOWNTREND, ADX 27, RSI 60, close vs EMA20/50/200: +9.4%/+9.3%/-30.7%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -882,11 +882,11 @@
         {
           "check": "history",
           "sev": "BLOCK",
-          "detail": "hanya 293 bar (< 400)"
+          "detail": "hanya 294 bar (< 400)"
         }
       ],
       "status": "DATA_BLOCKED",
-      "note": "history: hanya 293 bar (< 400)"
+      "note": "history: hanya 294 bar (< 400)"
     },
     {
       "key": "idx__ENRG__1d",
@@ -908,15 +908,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 680.0,
+        "entry_ref": 675.0,
         "entry_zone": [
-          666.341605,
-          693.658395
+          661.692205,
+          688.307795
         ],
-        "stop": 637.6832104324825,
-        "target": 806.9503687025525,
+        "stop": 643.3844096873052,
+        "target": 769.8467709380845,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -925,11 +925,11 @@
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 0.83 -> +0.00",
-          "ADX 30 > 25 tren kuat -> +0.05",
-          "ATR 8.0% sangat tinggi -> -0.10"
+          "ADX 28 > 25 tren kuat -> +0.05",
+          "ATR 7.9% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 30, RSI 51, close vs EMA20/50/200: +4.4%/-11.3%/-35.9%",
+          "regime DOWNTREND, ADX 28, RSI 51, close vs EMA20/50/200: +3.3%/-11.5%/-36.1%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -953,15 +953,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
         "entry_ref": 515.0,
         "entry_zone": [
-          509.534356,
-          520.465644
+          509.656902,
+          520.343098
         ],
-        "stop": 499.06871277438626,
-        "target": 562.7938616768413,
+        "stop": 499.31380471907295,
+        "target": 562.0585858427812,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -972,7 +972,7 @@
           "PF OOS 0.15 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 17, RSI 48, close vs EMA20/50/200: -0.4%/-3.6%/-15.0%",
+          "regime DOWNTREND, ADX 16, RSI 48, close vs EMA20/50/200: -0.4%/-3.5%/-14.9%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -994,15 +994,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 1405.0,
+        "entry_ref": 1385.0,
         "entry_zone": [
-          1390.967029,
-          1419.032971
+          1371.43367,
+          1398.56633
         ],
-        "stop": 1371.9340579617915,
-        "target": 1454.5989130573128,
+        "stop": 1352.8673395359494,
+        "target": 1433.1989906960757,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1014,7 +1014,7 @@
           "ADX 47 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 47, RSI 33, close vs EMA20/50/200: -6.2%/-15.9%/-30.3%",
+          "regime DOWNTREND, ADX 47, RSI 31, close vs EMA20/50/200: -6.9%/-16.5%/-31.1%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1036,15 +1036,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "donchian_breakout",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
         "entry_ref": 2310.0,
         "entry_zone": [
-          2258.504684,
-          2361.495316
+          2260.754349,
+          2359.245651
         ],
-        "stop": 1915.0,
-        "target": 3495.0,
+        "stop": 2110.0,
+        "target": 2910.0,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1053,10 +1053,10 @@
         "confidence_notes": [
           "verdict validasi FIX -> basis 0.35",
           "PF OOS 3.79 -> +0.20",
-          "ATR 8.9% sangat tinggi -> -0.10"
+          "ATR 8.5% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 21, RSI 41, close vs EMA20/50/200: -6.3%/-23.3%/-47.6%",
+          "regime DOWNTREND, ADX 20, RSI 41, close vs EMA20/50/200: -5.8%/-22.6%/-47.4%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1078,15 +1078,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
         "entry_ref": 1025.0,
         "entry_zone": [
-          1013.628593,
-          1036.371407
+          1014.083694,
+          1035.916306
         ],
-        "stop": 1002.2571866064436,
-        "target": 1070.4856267871128,
+        "stop": 1003.1673875631262,
+        "target": 1068.6652248737475,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1098,7 +1098,7 @@
           "ADX 47 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 47, RSI 30, close vs EMA20/50/200: -6.8%/-15.9%/-23.5%",
+          "regime DOWNTREND, ADX 47, RSI 30, close vs EMA20/50/200: -6.2%/-15.4%/-23.3%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1120,15 +1120,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 7300.0,
+        "entry_ref": 7450.0,
         "entry_zone": [
-          7251.226223,
-          7348.773777
+          7401.585065,
+          7498.414935
         ],
-        "stop": 6977.452446643959,
-        "target": 7945.095106712082,
+        "stop": 7178.170129026533,
+        "target": 7993.659741946934,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1139,7 +1139,7 @@
           "PF OOS 1.38 -> +0.05"
         ],
         "reasons": [
-          "regime UPTREND, ADX 19, RSI 59, close vs EMA20/50/200: +2.1%/+4.1%/+4.9%",
+          "regime UPTREND, ADX 18, RSI 64, close vs EMA20/50/200: +3.8%/+5.9%/+7.0%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "UPTREND",
@@ -1167,15 +1167,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
-        "action": "AVOID_OR_EXIT",
-        "entry_ref": 143.0,
+        "as_of": "2026-12-08 09:00:00+00:00",
+        "action": "NO_TRADE",
+        "entry_ref": 147.0,
         "entry_zone": [
-          140.823238,
-          145.176762
+          144.871578,
+          149.128422
         ],
-        "stop": 136.64647527790646,
-        "target": 152.5302870831403,
+        "stop": 136.74315561519887,
+        "target": 162.3852665772017,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1183,12 +1183,11 @@
         "confidence": 0.0,
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
-          "PF OOS 0.32 -> +0.00",
-          "ATR 6.1% sangat tinggi -> -0.10"
+          "PF OOS 0.32 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 23, RSI 55, close vs EMA20/50/200: +3.9%/-0.6%/-17.5%",
-          "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
+          "regime DOWNTREND, ADX 23, RSI 57, close vs EMA20/50/200: +6.1%/+2.1%/-15.1%",
+          "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
         "validation_verdict": "SCRAP",
@@ -1211,15 +1210,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 2800.0,
+        "entry_ref": 2760.0,
         "entry_zone": [
-          2775.26302,
-          2824.73698
+          2735.601376,
+          2784.398624
         ],
-        "stop": 2640.5260402078115,
-        "target": 3039.2109396882825,
+        "stop": 2671.202751621539,
+        "target": 2893.1958725676914,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1230,7 +1229,7 @@
           "PF OOS 0.85 -> +0.00"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 18, RSI 54, close vs EMA20/50/200: +2.5%/-0.2%/-7.9%",
+          "regime DOWNTREND, ADX 17, RSI 51, close vs EMA20/50/200: +0.9%/-1.5%/-9.1%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1249,11 +1248,11 @@
         {
           "check": "history",
           "sev": "BLOCK",
-          "detail": "hanya 345 bar (< 400)"
+          "detail": "hanya 346 bar (< 400)"
         }
       ],
       "status": "DATA_BLOCKED",
-      "note": "history: hanya 345 bar (< 400)"
+      "note": "history: hanya 346 bar (< 400)"
     },
     {
       "key": "idx__DSSA__1d",
@@ -1266,7 +1265,7 @@
         {
           "check": "stale_bars",
           "sev": "BLOCK",
-          "detail": "744 bar (38.3%) volume 0 & datar"
+          "detail": "744 bar (38.2%) volume 0 & datar"
         },
         {
           "check": "volume.spikes",
@@ -1275,7 +1274,7 @@
         }
       ],
       "status": "DATA_BLOCKED",
-      "note": "stale_bars: 744 bar (38.3%) volume 0 & datar"
+      "note": "stale_bars: 744 bar (38.2%) volume 0 & datar"
     },
     {
       "key": "idx__TPIA__1d",
@@ -1291,15 +1290,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 1320.0,
+        "entry_ref": 1305.0,
         "entry_zone": [
-          1297.257055,
-          1342.742945
+          1282.899408,
+          1327.100592
         ],
-        "stop": 1259.5141103332771,
-        "target": 1501.4576690001686,
+        "stop": 1250.7988167380431,
+        "target": 1467.6035497858707,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1308,10 +1307,10 @@
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 2.69 -> +0.20",
-          "ATR 6.9% sangat tinggi -> -0.10"
+          "ATR 6.8% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 16, RSI 49, close vs EMA20/50/200: +0.3%/-7.4%/-54.7%",
+          "regime DOWNTREND, ADX 16, RSI 48, close vs EMA20/50/200: -0.8%/-8.1%/-55.0%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1333,15 +1332,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 144.0,
+        "entry_ref": 141.0,
         "entry_zone": [
-          142.407015,
-          145.592985
+          139.413657,
+          142.586343
         ],
-        "stop": 134.81403082242767,
-        "target": 157.77895376635848,
+        "stop": 137.82731433511142,
+        "target": 145.75902849733285,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1352,7 +1351,7 @@
           "PF OOS 3.86 -> +0.20"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 21, RSI 52, close vs EMA20/50/200: +2.2%/-4.4%/-28.1%",
+          "regime DOWNTREND, ADX 20, RSI 49, close vs EMA20/50/200: +0.1%/-6.1%/-29.4%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1374,15 +1373,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 775.0,
+        "entry_ref": 785.0,
         "entry_zone": [
-          768.685558,
-          781.314442
+          778.779447,
+          791.220553
         ],
-        "stop": 742.3711163696039,
-        "target": 823.9433254455942,
+        "stop": 742.558893771775,
+        "target": 848.6616593423374,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1393,7 +1392,7 @@
           "PF OOS 1.84 -> +0.16"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 19, RSI 50, close vs EMA20/50/200: -0.8%/+1.0%/-8.9%",
+          "regime DOWNTREND, ADX 18, RSI 53, close vs EMA20/50/200: +0.4%/+2.3%/-7.6%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -1415,15 +1414,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 1640.0,
+        "entry_ref": 1610.0,
         "entry_zone": [
-          1627.763818,
-          1652.236182
+          1598.012831,
+          1621.987169
         ],
-        "stop": 1605.5276365615803,
-        "target": 1691.7085451576295,
+        "stop": 1581.0256625214674,
+        "target": 1653.4615062177988,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1432,10 +1431,10 @@
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 0.00 -> +0.00",
-          "ADX 33 > 25 tren kuat -> +0.05"
+          "ADX 32 > 25 tren kuat -> +0.05"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 33, RSI 60, close vs EMA20/50/200: +2.7%/+4.3%/-4.7%",
+          "regime DOWNTREND, ADX 32, RSI 55, close vs EMA20/50/200: +0.7%/+2.3%/-6.4%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -1457,15 +1456,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 81.0,
+        "entry_ref": 76.0,
         "entry_zone": [
-          79.753098,
-          82.246902
+          74.752876,
+          77.247124
         ],
-        "stop": 77.50619529427972,
-        "target": 86.24070705858043,
+        "stop": 73.50575277325974,
+        "target": 79.74137084011039,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1474,11 +1473,11 @@
         "confidence_notes": [
           "verdict validasi SCRAP -> basis 0.00",
           "PF OOS 0.00 -> +0.00",
-          "ADX 28 > 25 tren kuat -> +0.05",
-          "ATR 6.2% sangat tinggi -> -0.10"
+          "ADX 27 > 25 tren kuat -> +0.05",
+          "ATR 6.6% sangat tinggi -> -0.10"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 28, RSI 44, close vs EMA20/50/200: -2.0%/-18.3%/-52.1%",
+          "regime DOWNTREND, ADX 27, RSI 38, close vs EMA20/50/200: -7.3%/-22.7%/-54.8%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1500,15 +1499,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
-        "entry_ref": 24375.0,
+        "entry_ref": 25000.0,
         "entry_zone": [
-          24205.03697,
-          24544.96303
+          24830.123615,
+          25169.876385
         ],
-        "stop": 23285.073939943984,
-        "target": 26554.85212011203,
+        "stop": 23860.24722994799,
+        "target": 27279.505540104023,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1519,7 +1518,7 @@
           "PF OOS 1.94 -> +0.19"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 11, RSI 51, close vs EMA20/50/200: +0.6%/+0.2%/-3.6%",
+          "regime DOWNTREND, ADX 11, RSI 57, close vs EMA20/50/200: +2.9%/+2.6%/-1.1%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
@@ -1547,15 +1546,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 362.0,
+        "entry_ref": 364.0,
         "entry_zone": [
-          353.293233,
-          370.706767
+          355.593717,
+          372.406283
         ],
-        "stop": 344.5864668109407,
-        "target": 396.8270663781186,
+        "stop": 343.18743346730207,
+        "target": 405.62513306539586,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1565,7 +1564,7 @@
           "belum ada validasi walk-forward untuk simbol+strategi ini -> jalankan `validate` dulu"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 25, RSI 41, close vs EMA20/50/200: -7.3%/-25.9%/-57.5%",
+          "regime DOWNTREND, ADX 24, RSI 41, close vs EMA20/50/200: -6.2%/-24.7%/-57.0%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1622,15 +1621,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 28.0,
+        "entry_ref": 27.0,
         "entry_zone": [
-          27.546529,
-          28.453471
+          26.561063,
+          27.438937
         ],
-        "stop": 27.093058645488625,
-        "target": 29.81388270902275,
+        "stop": 26.12212588509658,
+        "target": 28.75574822980684,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1640,7 +1639,7 @@
           "belum ada validasi walk-forward untuk simbol+strategi ini -> jalankan `validate` dulu"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 16, RSI 40, close vs EMA20/50/200: -4.8%/-21.3%/-62.8%",
+          "regime DOWNTREND, ADX 16, RSI 36, close vs EMA20/50/200: -7.5%/-23.4%/-63.9%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1661,7 +1660,7 @@
         {
           "check": "stale_bars",
           "sev": "WARN",
-          "detail": "37 bar (2.8%) volume 0 & datar"
+          "detail": "37 bar (2.7%) volume 0 & datar"
         },
         {
           "check": "volume.spikes",
@@ -1675,15 +1674,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 79.0,
+        "entry_ref": 78.0,
         "entry_zone": [
-          76.79659,
-          81.20341
+          75.918262,
+          80.081738
         ],
-        "stop": 73.59317907425,
-        "target": 89.8136418515,
+        "stop": 73.83652342608929,
+        "target": 86.32695314782143,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1693,13 +1692,13 @@
           "belum ada validasi walk-forward untuk simbol+strategi ini -> jalankan `validate` dulu"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 41, RSI 31, close vs EMA20/50/200: -10.1%/-45.7%/-83.1%",
+          "regime DOWNTREND, ADX 41, RSI 31, close vs EMA20/50/200: -10.3%/-45.4%/-83.2%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
         "validation_verdict": "NONE",
         "data_warnings": [
-          "stale_bars: 37 bar (2.8%) volume 0 & datar",
+          "stale_bars: 37 bar (2.7%) volume 0 & datar",
           "volume.spikes: 28 bar volume > 20x median"
         ]
       }
@@ -1724,15 +1723,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 248.0,
+        "entry_ref": 252.0,
         "entry_zone": [
-          243.535938,
-          252.464062
+          247.676228,
+          256.323772
         ],
-        "stop": 237.0718753280704,
-        "target": 269.8562493438592,
+        "stop": 237.3524556617797,
+        "target": 281.2950886764406,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1742,7 +1741,7 @@
           "belum ada validasi walk-forward untuk simbol+strategi ini -> jalankan `validate` dulu"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 20, RSI 47, close vs EMA20/50/200: -0.4%/-10.4%/-26.4%",
+          "regime DOWNTREND, ADX 19, RSI 49, close vs EMA20/50/200: +1.1%/-8.6%/-25.1%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
@@ -1841,15 +1840,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
-        "action": "AVOID_OR_EXIT",
-        "entry_ref": 264.0,
+        "as_of": "2026-12-08 09:00:00+00:00",
+        "action": "NO_TRADE",
+        "entry_ref": 284.0,
         "entry_zone": [
-          259.312582,
-          268.687418
+          279.183112,
+          288.816888
         ],
-        "stop": 246.6251648112459,
-        "target": 298.7496703775082,
+        "stop": 246.36622446758548,
+        "target": 359.26755106482904,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1859,8 +1858,8 @@
           "belum ada validasi walk-forward untuk simbol+strategi ini -> jalankan `validate` dulu"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 20, RSI 53, close vs EMA20/50/200: +3.5%/-5.0%/-25.2%",
-          "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
+          "regime DOWNTREND, ADX 21, RSI 60, close vs EMA20/50/200: +10.1%/+2.1%/-19.4%",
+          "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "DOWNTREND",
         "validation_verdict": "NONE",
@@ -1890,15 +1889,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "NO_TRADE",
         "entry_ref": 111.0,
         "entry_zone": [
-          109.222396,
-          112.777604
+          109.188654,
+          112.811346
         ],
-        "stop": 102.44479222458217,
-        "target": 128.11041555083565,
+        "stop": 102.37730706568344,
+        "target": 128.24538586863312,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1908,7 +1907,7 @@
           "belum ada validasi walk-forward untuk simbol+strategi ini -> jalankan `validate` dulu"
         ],
         "reasons": [
-          "regime SIDEWAYS, ADX 18, RSI 56, close vs EMA20/50/200: +3.4%/+1.7%/+0.0%",
+          "regime SIDEWAYS, ADX 20, RSI 56, close vs EMA20/50/200: +3.1%/+1.6%/+0.0%",
           "tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir"
         ],
         "regime": "SIDEWAYS",
@@ -1938,15 +1937,15 @@
         "market": "idx",
         "timeframe": "1d",
         "strategy": "trend_pullback",
-        "as_of": "2026-12-07 09:00:00+00:00",
+        "as_of": "2026-12-08 09:00:00+00:00",
         "action": "AVOID_OR_EXIT",
-        "entry_ref": 116.0,
+        "entry_ref": 117.0,
         "entry_zone": [
-          114.215277,
-          117.784723
+          115.271328,
+          118.728672
         ],
-        "stop": 108.43055364944622,
-        "target": 131.13889270110755,
+        "stop": 108.54265696020006,
+        "target": 133.91468607959987,
         "rr": 0.0,
         "qty": 0.0,
         "position_value": 0.0,
@@ -1956,7 +1955,7 @@
           "belum ada validasi walk-forward untuk simbol+strategi ini -> jalankan `validate` dulu"
         ],
         "reasons": [
-          "regime DOWNTREND, ADX 25, RSI 50, close vs EMA20/50/200: +1.4%/-7.1%/-23.6%",
+          "regime DOWNTREND, ADX 24, RSI 51, close vs EMA20/50/200: +2.1%/-6.0%/-22.8%",
           "close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli"
         ],
         "regime": "DOWNTREND",
