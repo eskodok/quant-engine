@@ -1,15 +1,15 @@
-# Scan harian — 2026-12-16 10:13 UTC (17:13 WIB)
+# Scan harian — 2026-12-17 03:15 UTC (10:15 WIB)
 
 | Simbol | TF | Aksi | Regime | Conf | Close | SL | TP | Validasi | Catatan |
 |---|---|---|---|---|---|---|---|---|---|
-| BTC/USDT | 4h | **NO_TRADE** | DOWNTREND | 60% | 44,576.2 |  |  | FIX |  |
-| ETH/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,395.38 |  |  | SCRAP |  |
-| SOL/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 17% | 55.77 |  |  | SCRAP |  |
-| BNB/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 431.697 |  |  | FIX |  |
-| BTC/USDT | 1d | **NO_TRADE** | DOWNTREND | 50% | 44,304 |  |  | FIX | outlier.return |
-| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,381.16 |  |  | SCRAP | outlier.return |
-| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 7% | 54.92 |  |  | SCRAP | outlier.return |
-| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 50% | 430.938 |  |  | FIX | outlier.return |
+| BTC/USDT | 4h | **NO_TRADE** | DOWNTREND | 60% | 44,038.4 |  |  | FIX |  |
+| ETH/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 5% | 1,360.57 |  |  | SCRAP |  |
+| SOL/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 17% | 54.21 |  |  | SCRAP |  |
+| BNB/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 430.3 |  |  | FIX |  |
+| BTC/USDT | 1d | **NO_TRADE** | DOWNTREND | 50% | 44,038.4 |  |  | FIX | outlier.return |
+| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,360.57 |  |  | SCRAP | outlier.return |
+| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 7% | 54.21 |  |  | SCRAP | outlier.return |
+| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 50% | 430.3 |  |  | FIX | outlier.return |
 | BBCA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 5% | 5,700 |  |  | SCRAP |  |
 | BBRI | 1d | **AVOID_OR_EXIT** | DOWNTREND | 8% | 2,880 |  |  | SCRAP |  |
 | BMRI | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 3,800 |  |  | SCRAP |  |

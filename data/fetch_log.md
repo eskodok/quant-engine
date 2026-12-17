@@ -1,15 +1,15 @@
-# Fetch log — 2026-12-16 10:12 UTC
+# Fetch log — 2026-12-17 03:14 UTC
 
 | item | status | bar | bar terakhir | sumber |
 |---|---|---|---|---|
-| crypto_spot__BTC-USDT__4h | OK | 4999 | 2026-12-16 04:00:00+00:00 | kucoin:BTC/USDT |
-| crypto_spot__ETH-USDT__4h | OK | 4999 | 2026-12-16 04:00:00+00:00 | kucoin:ETH/USDT |
-| crypto_spot__SOL-USDT__4h | OK | 4999 | 2026-12-16 04:00:00+00:00 | kucoin:SOL/USDT |
-| crypto_spot__BNB-USDT__4h | OK | 11999 | 2026-12-16 04:00:00+00:00 | kucoin:BNB/USDT |
-| crypto_spot__BTC-USDT__1d | OK | 3338 | 2026-12-15 00:00:00+00:00 | kucoin:BTC/USDT |
-| crypto_spot__ETH-USDT__1d | OK | 3318 | 2026-12-15 00:00:00+00:00 | kucoin:ETH/USDT |
-| crypto_spot__SOL-USDT__1d | OK | 1960 | 2026-12-15 00:00:00+00:00 | kucoin:SOL/USDT |
-| crypto_spot__BNB-USDT__1d | OK | 2737 | 2026-12-15 00:00:00+00:00 | kucoin:BNB/USDT |
+| crypto_spot__BTC-USDT__4h | OK | 4999 | 2026-12-16 20:00:00+00:00 | kucoin:BTC/USDT |
+| crypto_spot__ETH-USDT__4h | OK | 4999 | 2026-12-16 20:00:00+00:00 | kucoin:ETH/USDT |
+| crypto_spot__SOL-USDT__4h | OK | 4999 | 2026-12-16 20:00:00+00:00 | kucoin:SOL/USDT |
+| crypto_spot__BNB-USDT__4h | OK | 11999 | 2026-12-16 20:00:00+00:00 | kucoin:BNB/USDT |
+| crypto_spot__BTC-USDT__1d | OK | 3339 | 2026-12-16 00:00:00+00:00 | kucoin:BTC/USDT |
+| crypto_spot__ETH-USDT__1d | OK | 3319 | 2026-12-16 00:00:00+00:00 | kucoin:ETH/USDT |
+| crypto_spot__SOL-USDT__1d | OK | 1961 | 2026-12-16 00:00:00+00:00 | kucoin:SOL/USDT |
+| crypto_spot__BNB-USDT__1d | OK | 2738 | 2026-12-16 00:00:00+00:00 | kucoin:BNB/USDT |
 | idx__BBCA__1d | OK | 1947 | 2026-12-16 09:00:00+00:00 | idx |
 | idx__BBRI__1d | OK | 1947 | 2026-12-16 09:00:00+00:00 | idx |
 | idx__BMRI__1d | OK | 1947 | 2026-12-16 09:00:00+00:00 | idx |
