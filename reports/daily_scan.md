@@ -1,15 +1,15 @@
-# Scan harian — 2026-12-25 03:04 UTC (10:04 WIB)
+# Scan harian — 2026-12-28 02:52 UTC (09:52 WIB)
 
 | Simbol | TF | Aksi | Regime | Conf | Close | SL | TP | Validasi | Catatan |
 |---|---|---|---|---|---|---|---|---|---|
-| BTC/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 60% | 49,120.2 |  |  | FIX |  |
-| ETH/USDT | 4h | **NO_TRADE** | DOWNTREND | 0% | 1,560.86 |  |  | SCRAP |  |
-| SOL/USDT | 4h | **NO_TRADE** | DOWNTREND | 17% | 61.27 |  |  | SCRAP |  |
-| BNB/USDT | 4h | **NO_TRADE** | DOWNTREND | 55% | 463.053 |  |  | FIX |  |
-| BTC/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 49,120.2 |  |  | FIX | outlier.return |
-| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,560.86 |  |  | SCRAP | outlier.return |
-| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 7% | 61.27 |  |  | SCRAP | outlier.return |
-| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 463.053 |  |  | FIX | outlier.return |
+| BTC/USDT | 4h | **NO_TRADE** | DOWNTREND | 60% | 49,291 |  |  | FIX |  |
+| ETH/USDT | 4h | **NO_TRADE** | DOWNTREND | 5% | 1,578.22 |  |  | SCRAP |  |
+| SOL/USDT | 4h | **NO_TRADE** | DOWNTREND | 12% | 59.78 |  |  | SCRAP |  |
+| BNB/USDT | 4h | **NO_TRADE** | DOWNTREND | 55% | 463.483 |  |  | FIX |  |
+| BTC/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 49,291 |  |  | FIX | outlier.return |
+| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,578.22 |  |  | SCRAP | outlier.return |
+| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 12% | 59.78 |  |  | SCRAP | outlier.return |
+| BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 463.483 |  |  | FIX | outlier.return |
 | BBCA | 1d | **NO_TRADE** | DOWNTREND | 0% | 5,950 |  |  | SCRAP |  |
 | BBRI | 1d | **AVOID_OR_EXIT** | DOWNTREND | 8% | 2,990 |  |  | SCRAP |  |
 | BMRI | 1d | **NO_TRADE** | DOWNTREND | 0% | 3,950 |  |  | SCRAP |  |
@@ -32,7 +32,7 @@
 | BUMI | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 128 |  |  | SCRAP | volume.spikes |
 | ANTM | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 2,530 |  |  | SCRAP |  |
 | CDIA | 1d | DATA_BLOCKED | | | | | | | history: hanya 357 bar (< 400) |
-| DSSA | 1d | DATA_BLOCKED | | | | | | | stale_bars: 735 bar (37.8%) volume 0 & datar |
+| DSSA | 1d | DATA_BLOCKED | | | | | | | stale_bars: 731 bar (37.6%) volume 0 & datar |
 | TPIA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 20% | 1,300 |  |  | SCRAP |  |
 | SCMA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 20% | 126 |  |  | SCRAP |  |
 | KLBF | 1d | **NO_TRADE** | DOWNTREND | 16% | 775 |  |  | SCRAP |  |
@@ -44,7 +44,7 @@
 | KPIG | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 29 |  |  | NONE | volume.spikes |
 | LUCY | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 60 |  |  | NONE | stale_bars; volume.spikes |
 | BULL | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 210 |  |  | NONE | stale_bars |
-| BNBR | 1d | DATA_BLOCKED | | | | | | | stale_bars: 1040 bar (53.4%) volume 0 & datar; outlier.return: 2 bar |return| > 36% (terakhir 2026-05-18); outlier.gap_open: 2 open gap > 36% |
+| BNBR | 1d | DATA_BLOCKED | | | | | | | stale_bars: 1036 bar (53.3%) volume 0 & datar; outlier.return: 2 bar |return| > 36% (terakhir 2026-05-18); outlier.gap_open: 2 open gap > 36% |
 | COCO | 1d | DATA_BLOCKED | | | | | | | outlier.return: 2 bar |return| > 36% (terakhir 2026-06-29); outlier.gap_open: 2 open gap > 36% |
 | DEWA | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 236 |  |  | NONE | stale_bars; volume.spikes |
 | MUTU | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 97 |  |  | NONE | volume.spikes |
@@ -54,7 +54,7 @@
 
 ## Regime pasar
 
-- BTC/USDT (4h): DOWNTREND — close < EMA50: tren patah. Bila pegang posisi -> exit di open berikutnya; bila tidak -> jangan beli
+- BTC/USDT (4h): DOWNTREND — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
 - ETH/USDT (4h): DOWNTREND — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
 - SOL/USDT (4h): DOWNTREND — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
 - BNB/USDT (4h): DOWNTREND — tidak ada setup: syarat entry strategi tidak terpenuhi di bar terakhir
