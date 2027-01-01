@@ -1,14 +1,14 @@
-# Scan harian — 2026-12-31 03:43 UTC (10:43 WIB)
+# Scan harian — 2027-01-01 03:49 UTC (10:49 WIB)
 
 | Simbol | TF | Aksi | Regime | Conf | Close | SL | TP | Validasi | Catatan |
 |---|---|---|---|---|---|---|---|---|---|
-| BTC/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 55% | 49,994 |  |  | FIX |  |
-| ETH/USDT | 4h | **NO_TRADE** | SIDEWAYS | 0% | 1,596.25 |  |  | SCRAP |  |
-| SOL/USDT | 4h | **NO_TRADE** | DOWNTREND | 12% | 60.4 |  |  | SCRAP |  |
+| BTC/USDT | 4h | **AVOID_OR_EXIT** | DOWNTREND | 55% | 49,439.8 |  |  | FIX |  |
+| ETH/USDT | 4h | **NO_TRADE** | SIDEWAYS | 0% | 1,600.07 |  |  | SCRAP |  |
+| SOL/USDT | 4h | **NO_TRADE** | DOWNTREND | 12% | 59.96 |  |  | SCRAP |  |
 | BNB/USDT | 4h | **NO_TRADE** | DOWNTREND | 55% | 463.659 |  |  | FIX |  |
-| BTC/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 49,994 |  |  | FIX | outlier.return |
-| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,596.25 |  |  | SCRAP | outlier.return |
-| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 12% | 60.4 |  |  | SCRAP | outlier.return |
+| BTC/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 49,439.8 |  |  | FIX | outlier.return |
+| ETH/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 0% | 1,600.07 |  |  | SCRAP | outlier.return |
+| SOL/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 12% | 59.96 |  |  | SCRAP | outlier.return |
 | BNB/USDT | 1d | **AVOID_OR_EXIT** | DOWNTREND | 60% | 463.659 |  |  | FIX | outlier.return |
 | BBCA | 1d | **NO_TRADE** | DOWNTREND | 0% | 6,050 |  |  | SCRAP |  |
 | BBRI | 1d | **NO_TRADE** | DOWNTREND | 8% | 3,060 |  |  | SCRAP |  |
